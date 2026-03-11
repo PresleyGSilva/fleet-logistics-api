@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: fleet-logistics-api
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: DB_HOST
+        value: localhost  # Ideally should connect to a managed Postgres instance
+      - key: DB_PORT
+        value: 5432
